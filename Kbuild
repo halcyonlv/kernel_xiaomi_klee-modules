@@ -123,6 +123,6 @@ obj-y += drivers/input/misc/
 
 
 
-obj-y += mm/
+# obj-y += mm/
 
 endif
